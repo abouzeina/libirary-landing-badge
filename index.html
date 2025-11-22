@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المكتبة</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body class="preload-active">
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader"></div>
+    <p>جارٍ تحميل المكتبة...</p>
+  </div>
+
+  <!-- Page Content -->
+  <div id="app">
+    <header>
+      <div class="container header-inner">
+        <div class="logo">
+          <div class="logo-badge">📚</div>
+          <span>المكتبة</span>
+        </div>
+
+        <nav>
+          <ul>
+            <li><a href="#books">الكتب</a></li>
+            <li><a href="#about">من نحن</a></li>
+            <li><a href="#contact">تواصل</a></li>
+          </ul>
+        </nav>
+
+        <button class="theme-btn" id="themeToggle">
+          <span>🌙</span>
+          <span>وضع ليلي</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero container reveal">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-kicker">
+              <span></span>
+              مساحة هادئة لعشّاق القراءة
+            </div>
+            <h1 class="hero-title">رحلتك مع الكتب تبدأ من المكتبة.</h1>
+            <p class="hero-subtitle">
+              اختر كتابك، حضّر قهوتك المفضلة، واستمتع بتجربة قراءة عصرية وبسيطة
+              في صفحة هبوط مصمّمة خصّيصًا لمحبي القراءة.
+            </p>
+            <div class="hero-actions">
+              <a href="#books" class="btn btn-primary">استكشف الكتب الآن</a>
+              <a href="#about" class="btn btn-ghost">تعرّف على المكتبة</a>
+            </div>
+          </div>
+
+          <div class="hero-art-wrap">
+            <div class="hero-art">
+              <div class="hero-orbit"></div>
+              <div class="hero-book book-1"></div>
+              <div class="hero-book book-2"></div>
+              <div class="hero-book book-3"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BOOKS -->
+      <section id="books" class="container reveal">
+        <div class="section-heading">
+          <h2 class="section-title">مجموعة مختارة من الكتب</h2>
+          <p class="section-subtitle">
+            ستة كتب يمكنك تعديلها، حذفها، أو استبدالها بسهولة حسب محتوى المكتبة الحقيقية.
+          </p>
+        </div>
+
+        <div class="books-grid">
+
+          <!-- Book 1 -->
+          <article class="book-card">
+            <div class="book-img">
+              <img src="images/book1.jpg" alt="كتاب: بدايات هادئة">
+            </div>
+            <div class="book-info">
+              <h3>الخيميائي – The Alchemist</h3>
+              <p>رحلة ملهمة لشاب يسعى لتحقيق حلمه، مليئة بالحكمة والرمزية التي غيّرت حياة ملايين القرّاء.</p>
+            </div>
+          </article>
+
+          <!-- Book 2 -->
+          <article class="book-card">
+            <div class="book-img">
+              <img src="images/book2.jpg" alt="كتاب: ممرّات من الورق">
+            </div>
+            <div class="book-info">
+              <h3>قوة الآن – The Power of Now</h3>
+              <p>كتاب يساعدك على التحرر من التفكير الزائد، والعيش بسلام وتركيز في اللحظة الحالية.</p>
+            </div>
+          </article>
+
+          <!-- Book 3 -->
+          <article class="book-card">
+            <div class="book-img">
+              <img src="images/book3.jpg" alt="كتاب: مذكّرات قارئ">
+            </div>
+            <div class="book-info">
+              <h3>سيرة ابن هشام (مختصر السيرة النبوية)</h3>
+              <p>أحد أشهر كتب السيرة، شامل لأحداث حياة الرسول ﷺ، بأسلوب موثوق وسهل القراءة.</p>
+            </div>
+          </article>
+
+          <!-- Book 4 -->
+          <article class="book-card">
+            <div class="book-img">
+              <img src="images/book4.jpg" alt="كتاب: نحو ذات أوضح">
+            </div>
+            <div class="book-info">
+              <h3>شمس المعارف الحديثة – Understanding the Universe</h3>
+              <p>كتاب ممتع يشرح الكون بطريقة مبسطة، وصور مذهلة حول نشأة النجوم والمجرات.</p>
+            </div>
+          </article>
+
+          <!-- Book 5 -->
+          <article class="book-card">
+            <div class="book-img">
+              <img src="images/book5.jpg" alt="كتاب: عوالم من الخيال">
+            </div>
+            <div class="book-info">
+              <h3>الحكايات الخرافية – Fairy Tales Collection</h3>
+              <p>مجموعة قصص عالمية يحبها الأطفال والكبار، مثل سندريلا وذات الرداء الأحمر وغيرها.</p>
+            </div>
+          </article>
+
+          <!-- Book 6 -->
+          <article class="book-card">
+            <div class="book-img">
+              <img src="images/book6.jpg" alt="كتاب: فن القراءة الهادئة">
+            </div>
+            <div class="book-info">
+              <h3>فن اللامبالاة – The Subtle Art of Not Giving a F</h3>
+              <p>كتاب يغير طريقة تفكيرك في الحياة، ويركز على أهمية اختيار ما يستحق اهتمامك فعلًا.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="about-section container reveal">
+        <div class="section-heading">
+          <h2 class="section-title">من نحن</h2>
+          <p class="section-subtitle">مكتبة رقمية بروح ورقية، مخصّصة لعشّاق القراءة.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main glass">
+            <div class="about-tag">
+              <span></span>
+              المكتبة — تجربة قراءة رايقة
+            </div>
+            <p>
+              المكتبة هي صفحة هبوط لمكتبة إلكترونية أو متجر كتب بسيط، مصممة
+              لتكون واضحة، هادئة، وتظهر حبك للقراءة من أول نظرة.
+            </p>
+            <p>
+              تعتمد على أسلوب Glassmorphism عصري، ألوان مريحة للعين، ووضع ليلي كامل
+              يناسب القرّاء الذين يفضلون التصفّح في المساء.
+            </p>
+            <p>
+              يمكنك استخدام هذا التصميم كمشروع تخرّج، صفحة عرض لمكتبة حقيقية، أو
+              جزء من بورتفوليو احترافي في واجهات المستخدم.
+            </p>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number">+120</div>
+              <div class="stat-label">كتاب يمكن إضافتها في المكتبة</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">+50</div>
+              <div class="stat-label">قارئ نشِط في النادي القرائي</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">24/7</div>
+              <div class="stat-label">إمكانية تصفّح المكتبة في أي وقت</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="contact-section container reveal">
+        <div class="section-heading">
+          <h2 class="section-title">تواصل معنا</h2>
+          <p class="section-subtitle">
+            لديك اقتراح أو ترغب في طلب كتاب معيّن؟ يسعدنا تواصلك معنا من خلال النموذج التالي.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <form class="glass contact-form" action="#" method="post">
+            <div class="form-group">
+              <label for="name">الاسم الكامل</label>
+              <input type="text" id="name" name="name" placeholder="اكتب اسمك هنا" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">الرسالة</label>
+              <textarea id="message" name="message" placeholder="اكتب رسالتك أو طلبك هنا..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer reveal">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <div class="footer-brand-title">THE LIBRARY</div>
+          <p class="footer-brand-text">
+            صفحة هبوط عصرية ورايقة لمحبي القراءة، قابلة للتعديل بالكامل واستخدامها كنواة
+            لمكتبة إلكترونية أو مشروع واجهات أمامية متكامل.
+          </p>
+          <p class="footer-meta">
+            © 2025 المكتبة — جميع الحقوق محفوظة. يمكنك تعديل النصوص والألوان والصور بحرّية.
+          </p>
+        </div>
+        <div class="footer-socials">
+          <a href="#" class="social-chip" aria-label="فيسبوك">
+            <span></span>
+            <span>Facebook</span>
+          </a>
+          <a href="#" class="social-chip" aria-label="تويتر">
+            <span></span>
+            <span>Twitter</span>
+          </a>
+          <a href="#" class="social-chip" aria-label="إنستجرام">
+            <span></span>
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const body = document.body;
+    const themeToggleBtn = document.getElementById("themeToggle");
+
+    function setTheme(dark) {
+      if (dark) {
+        body.classList.add("dark");
+        themeToggleBtn.innerHTML = "<span>☀️</span><span>وضع نهاري</span>";
+        localStorage.setItem("zeina-theme", "dark");
+      } else {
+        body.classList.remove("dark");
+        themeToggleBtn.innerHTML = "<span>🌙</span><span>وضع ليلي</span>";
+        localStorage.setItem("zeina-theme", "light");
+      }
+    }
+
+    const savedTheme = localStorage.getItem("zeina-theme");
+    if (savedTheme === "dark") {
+      setTheme(true);
+    }
+
+    themeToggleBtn.addEventListener("click", () => {
+      const isDark = body.classList.contains("dark");
+      setTheme(!isDark);
+    });
+
+    window.addEventListener("load", () => {
+      const preloader = document.getElementById("preloader");
+      preloader.classList.add("hidden");
+      body.classList.remove("preload-active");
+      body.classList.add("page-loaded");
+    });
+
+    const reveals = document.querySelectorAll(".reveal");
+
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.15,
+      }
+    );
+
+    reveals.forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
